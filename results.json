@@ -1,0 +1,20 @@
+{
+  "dataset": "synthetic coloured rectangles, 64x64, 3 classes (not real imagery)",
+  "n_images": 120,
+  "classes": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "detector": "classical colour-threshold + connected components (not learned)",
+  "detections_before_nms": 622,
+  "detections_after_nms": 315,
+  "mAP@0.5": 1.0,
+  "mAP@0.75": 1.0,
+  "AP_per_class@0.5": {
+    "red": 1.0,
+    "green": 1.0,
+    "blue": 1.0
+  },
+  "encode_decode_roundtrip_mean_best_iou": 1.0
+}
